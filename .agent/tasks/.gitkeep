@@ -1,0 +1,7 @@
+# Tasks Directory
+
+此目錄用於追蹤進行中的任務。
+
+格式範例：
+- `feature-name.md` - 單一功能任務
+- `feature-name/` - 多階段任務目錄

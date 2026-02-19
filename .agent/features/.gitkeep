@@ -1,0 +1,8 @@
+# Features Directory
+
+此目錄用於記錄已完成的功能實作。
+
+格式範例：
+- `feature-name/plan.md` - 規劃
+- `feature-name/implementation.md` - 實作記錄
+- `feature-name/summary.md` - 完成總結

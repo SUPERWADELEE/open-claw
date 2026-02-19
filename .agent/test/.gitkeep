@@ -1,0 +1,8 @@
+# Test Documentation Directory
+
+此目錄用於測試相關文檔。
+
+建議內容：
+- `coverage-summary.md` - 測試覆蓋率摘要
+- `integration-test-guide.md` - 整合測試指南
+- `test-strategy.md` - 測試策略

@@ -1,0 +1,7 @@
+# Archive Directory
+
+此目錄用於歸檔過時的文檔。
+
+組織方式：
+- `YYYY-MM/` - 按月份歸檔
+- `deprecated/` - 棄用的文檔
